@@ -2,7 +2,7 @@ export const COMMAND_LINE_NAME = import.meta.env.VITE_APP_CLI_NAME || "abot";
 export const COMMAND_LINE_ALIAS = `@${COMMAND_LINE_NAME}`;
 
 export const COMMAND_LINE_RELEASES_URL =
-  "https://github.com/appifyhub/agent-cli/releases";
+  "https://github.com/appifyhub/abot-cli/releases";
 
 export const VERIFY_COMMAND = `${COMMAND_LINE_NAME} --version`;
 
