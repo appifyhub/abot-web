@@ -1,11 +1,11 @@
 [![License](https://img.shields.io/badge/License-OANAT--1.0-FA3080?logo=github&logoColor=white)](https://github.com/appifyhub/oanat-license)
-![Code](https://img.shields.io/github/repo-size/appifyhub/agent-web?logo=github&logoColor=white&label=Sources&color=FAFA20)
-![Issues](https://img.shields.io/github/issues-closed/appifyhub/agent-web?logo=github&logoColor=white&label=Issues&color=blue)
-![PRs](https://img.shields.io/github/issues-pr-closed/appifyhub/agent-web?logo=github&logoColor=white&label=PRs&color=blue)
+![Code](https://img.shields.io/github/repo-size/appifyhub/abot-web?logo=github&logoColor=white&label=Sources&color=FAFA20)
+![Issues](https://img.shields.io/github/issues-closed/appifyhub/abot-web?logo=github&logoColor=white&label=Issues&color=blue)
+![PRs](https://img.shields.io/github/issues-pr-closed/appifyhub/abot-web?logo=github&logoColor=white&label=PRs&color=blue)
 
 # Abot's Web App
 
-A companion frontend for [Abot](https://github.com/appifyhub/agent-backend) – your open intelligent virtual assistant. Built for speed, accessibility, and a beautiful user experience.
+A companion frontend for [Abot](https://github.com/appifyhub/abot-backend) – your open intelligent virtual assistant. Built for speed, accessibility, and a beautiful user experience.
 
 ## About the project
 
@@ -20,7 +20,7 @@ See the rest of this document for a developer's overview and information on how 
 
 ### Access
 
-We're not listing each bot here individually – but you can run [the service](https://github.com/appifyhub/agent-backend) locally on your machine and connect it to your own bot, and use this app to interact with it.
+We're not listing each bot here individually – but you can run [the service](https://github.com/appifyhub/abot-backend) locally on your machine and connect it to your own bot, and use this app to interact with it.
 
 ## ⚠️ Before you continue…
 
@@ -108,4 +108,4 @@ Check out the license [here](./LICENSE).
 
 ---
 
-For backend and API details, see the [backend repository](https://github.com/appifyhub/agent-backend).
+For backend and API details, see the [backend repository](https://github.com/appifyhub/abot-backend).
