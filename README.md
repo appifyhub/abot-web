@@ -1,4 +1,4 @@
-![License](https://img.shields.io/github/license/appifyhub/agent-web?logo=github&logoColor=white&label=License&color=FA3080)
+[![License](https://img.shields.io/badge/License-OANAT--1.0-FA3080?logo=github&logoColor=white)](https://github.com/appifyhub/oanat-license)
 ![Code](https://img.shields.io/github/repo-size/appifyhub/agent-web?logo=github&logoColor=white&label=Sources&color=FAFA20)
 ![Issues](https://img.shields.io/github/issues-closed/appifyhub/agent-web?logo=github&logoColor=white&label=Issues&color=blue)
 ![PRs](https://img.shields.io/github/issues-pr-closed/appifyhub/agent-web?logo=github&logoColor=white&label=PRs&color=blue)
