@@ -176,6 +176,12 @@ const PurchaseRecordCard: React.FC<PurchaseRecordCardProps> = ({
                   )}
                   <div className="flex justify-between gap-4">
                     <span className="text-muted-foreground min-w-0 truncate">
+                      {t("purchases.record.tax")}
+                    </span>
+                    <span className="shrink-0">{formatCurrency(record.tax_cents ?? 0)}</span>
+                  </div>
+                  <div className="flex justify-between gap-4">
+                    <span className="text-muted-foreground min-w-0 truncate">
                       {t("purchases.record.gumroad_fee")}
                     </span>
                     <span className="shrink-0">{formatCurrency(record.gumroad_fee)}</span>
@@ -185,7 +191,7 @@ const PurchaseRecordCard: React.FC<PurchaseRecordCardProps> = ({
                       <span className="text-muted-foreground min-w-0 truncate">
                         {t("purchases.record.discover_fee")}
                       </span>
-                      <span className="shrink-0">{t("always")}</span>
+                      <span className="shrink-0">{t("purchases.record.yes")}</span>
                     </div>
                   )}
                   {record.affiliate_credit_amount_cents > 0 && (

@@ -45,8 +45,8 @@ const PurchaseStats: React.FC<PurchaseStatsProps> = ({ stats, isLoading = false 
         <div className="flex flex-col space-y-1 text-sm">
           {Object.entries(data)
             .sort(([nameA, statsA], [nameB, statsB]) => {
-              if (statsB.total_net_cost_cents !== statsA.total_net_cost_cents) {
-                return statsB.total_net_cost_cents - statsA.total_net_cost_cents;
+              if (statsB.total_cost_cents !== statsA.total_cost_cents) {
+                return statsB.total_cost_cents - statsA.total_cost_cents;
               }
               if (statsB.record_count !== statsA.record_count) {
                 return statsB.record_count - statsA.record_count;
@@ -62,7 +62,7 @@ const PurchaseStats: React.FC<PurchaseStatsProps> = ({ stats, isLoading = false 
                     {displayName}
                   </span>
                   <span className="shrink-0 text-xs flex items-center gap-1">
-                    <span className="text-primary dark:text-accent-amber">{formatCurrency(aggregateStats.total_net_cost_cents)}</span>
+                    <span className="text-primary dark:text-accent-amber">{formatCurrency(aggregateStats.total_cost_cents)}</span>
                     <span className="text-muted-foreground">({aggregateStats.record_count})</span>
                   </span>
                 </div>

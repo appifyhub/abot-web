@@ -45,6 +45,7 @@ export interface PurchaseRecord {
   sale_id: string;
   sale_timestamp: string;
   price: number;
+  tax_cents: number;
   product_id: string;
   product_name: string;
   product_permalink: string;
