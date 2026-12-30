@@ -213,8 +213,10 @@
       "sale_date": "Satın alma tarihi",
       "purchase_info": "Satın Alma Bilgisi",
       "license_key": "Lisans Anahtarı",
+      "tax": "Vergi",
       "gumroad_fee": "Gumroad Ücreti",
       "discover_fee": "Discover Ücreti",
+      "yes": "Evet",
       "affiliate_credit": "Afiliasyon Kredisi",
       "buy_again": "Tekrar Satın Al"
     },

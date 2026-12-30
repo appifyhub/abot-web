@@ -213,8 +213,10 @@
       "sale_date": "खरीद तिथि",
       "purchase_info": "खरीद जानकारी",
       "license_key": "लाइसेंस कुंजी",
+      "tax": "कर",
       "gumroad_fee": "गुमरोड शुल्क",
       "discover_fee": "डिस्कवर शुल्क",
+      "yes": "हाँ",
       "affiliate_credit": "संबद्ध क्रेडिट",
       "buy_again": "फिर से खरीदें"
     },

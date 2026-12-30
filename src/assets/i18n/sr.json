@@ -213,8 +213,10 @@
       "sale_date": "Datum kupovine",
       "purchase_info": "Informacije o kupovini",
       "license_key": "Licencni ključ",
+      "tax": "Porez",
       "gumroad_fee": "Gumroad naknada",
       "discover_fee": "Discover naknada",
+      "yes": "Da",
       "affiliate_credit": "Partnerski kredit",
       "buy_again": "Kupi ponovo"
     },
