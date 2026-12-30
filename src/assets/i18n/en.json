@@ -213,8 +213,10 @@
       "sale_date": "Purchase Date",
       "purchase_info": "Purchase Info",
       "license_key": "License Key",
+      "tax": "Tax",
       "gumroad_fee": "Gumroad Fee",
       "discover_fee": "Discover Fee",
+      "yes": "Yes",
       "affiliate_credit": "Affiliate Credit",
       "buy_again": "Buy Again"
     },

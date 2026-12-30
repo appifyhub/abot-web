@@ -213,8 +213,10 @@
       "sale_date": "购买日期",
       "purchase_info": "购买信息",
       "license_key": "许可证密钥",
+      "tax": "税费",
       "gumroad_fee": "Gumroad 费用",
       "discover_fee": "Discover 费用",
+      "yes": "是",
       "affiliate_credit": "联盟信用",
       "buy_again": "再次购买"
     },

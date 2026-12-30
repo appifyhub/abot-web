@@ -75,7 +75,7 @@ const SettingActionBar: React.FC<SettingActionBarProps> = ({
       {showActionButton && (
         <Button
           variant="brand"
-          className="h-9 cursor-pointer rounded-full px-[0.85rem] text-sm disabled:bg-primary/30 disabled:text-primary-foreground/55 disabled:opacity-100 disabled:shadow-none"
+          className="h-9 cursor-pointer rounded-full px-[0.85rem] text-sm font-bold disabled:bg-primary/30 disabled:text-primary-foreground/55 disabled:opacity-100 disabled:shadow-none"
           disabled={actionDisabled}
           onClick={onActionClicked}
         >

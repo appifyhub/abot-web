@@ -213,8 +213,10 @@
       "sale_date": "تاريخ الشراء",
       "purchase_info": "معلومات الشراء",
       "license_key": "مفتاح الترخيص",
+      "tax": "الضريبة",
       "gumroad_fee": "رسوم جمرود",
       "discover_fee": "رسوم ديسكفر",
+      "yes": "نعم",
       "affiliate_credit": "رصيد الشريك",
       "buy_again": "اشتري مرة أخرى"
     },

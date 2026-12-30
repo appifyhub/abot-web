@@ -213,8 +213,10 @@
       "sale_date": "Дата покупки",
       "purchase_info": "Информация о покупке",
       "license_key": "Ключ лицензии",
+      "tax": "Налог",
       "gumroad_fee": "Комиссия Gumroad",
       "discover_fee": "Комиссия Discover",
+      "yes": "Да",
       "affiliate_credit": "Кредит партнера",
       "buy_again": "Купить снова"
     },
